@@ -1,530 +1,534 @@
 Promissed land VOCABULARY
-English – Khmer – IPA
+English – Khmer – IPA – Part of speech (N. / V. / Adj. / Adv. / Phr.)
 
-Word	Khmer	IPA
+Word	Khmer	IPA	Part of speech
 ────────────────────────────────────────────────────────────────────────────────
 
   【 A 】
-Ability	សមត្ថភាព	/əˈbɪləti/
-Afghanistan	អាហ្វហ្គានីស្ថាន	/æfˈɡæn.ɪ.stæn/
-Access	ការចូលប្រើ	/ˈæk.ses/
-Accident	គ្រោះថ្នាក់	/ˈæk.sɪ.dənt/
-Accountability	ភាពទទួលខុសត្រូវ	/əˌkaʊn.təˈbɪl.ə.ti/
-Achievement	សមិទ្ធផល	/əˈtʃiːv.mənt/
-Action	សកម្មភាព	/ˈæk.ʃən/
-Activism	សកម្មភាពតវ៉ា	/ˈæk.tɪ.vɪ.zəm/
-Activity	សកម្មភាព	/ækˈtɪv.ə.ti/
-Adaptation	ការសម្របខ្លួន	/ˌæd.əpˈteɪ.ʃən/
-Addition	ការបន្ថែម	/əˈdɪʃ.ən/
-Address	អាសយដ្ឋាន	/əˈdres/
-Administration	រដ្ឋបាល	/ədˌmɪn.ɪˈstreɪ.ʃən/
-Advantage	អត្ថប្រយោជន៍	/ədˈvɑːn.tɪdʒ/
-Adventure	ការផ្សងព្រេង	/ədˈven.tʃər/
-Advertisement	ការផ្សព្វផ្សាយ	/ədˈvɜːr.tɪs.mənt/
-Advice	ដំបូន្មាន	/ədˈvaɪs/
-Advisor	អ្នកប្រឹក្សា	/ədˈvaɪ.zər/
-Advocate	អ្នកគាំទ្រ	/ˈæd.və.keɪt/
-Age	អាយុ	/eɪdʒ/
-Agreement	កិច្ចព្រមព្រៀង	/əˈɡriː.mənt/
-Agriculture	កសិកម្ម	/ˈæɡ.rɪ.kʌl.tʃər/
-Aid	ជំនួយ	/eɪd/
-Air	ខ្យល់	/er/
-Airline	ក្រុមហ៊ុនអាកាសចរណ៍	/ˈer.laɪn/
-Airport	អាកាសយានដ្ឋាន	/ˈer.pɔːrt/
-Alcohol	ស្រា	/ˈæl.kə.hɔːl/
-Alliance	សម្ព័ន្ធភាព	/əˈlaɪ.əns/
-Ambassador	ឯកអគ្គរដ្ឋទូត	/æmˈbæs.ə.dər/
-Ambition	បំណងប្រាថ្នា	/æmˈbɪʃ.ən/
-Ambitious	មានបំណងខ្ពស់	/æmˈbɪʃ.əs/
-Amendment	វិសោធនកម្ម	/əˈmend.mənt/
-Amount	ចំនួន	/əˈmaʊnt/
-Analysis	ការវិភាគ	/əˈnæl.ə.sɪs/
-Anger	ភាពខឹង	/ˈæŋ.ɡər/
-Animal	សត្វ	/ˈæn.ɪ.məl/
-Anniversary	ខួប	/ˌæn.əˈvɝː.sə.ri/
-Answer	ចម្លើយ	/ˈæn.sər/
-Anxiety	ការព្រួយបារម្ភ	/æŋˈzaɪ.ə.ti/
-Apartment	អាផាតមិន	/əˈpɑːrt.mənt/
-Appearance	រូបរាង	/əˈpɪr.əns/
-Application	ពាក្យសុំ/កម្មវិធី	/ˌæp.lɪˈkeɪ.ʃən/
-Appointment	ការណាត់ជួប	/əˈpɔɪnt.mənt/
-Approval	ការអនុម័ត	/əˈpruː.vəl/
-Area	តំបន់	/ˈer.i.ə/
-Argument	ការប្រកែក	/ˈɑːr.ɡjə.mənt/
-Army	កងទ័ព	/ˈɑːr.mi/
-Arrival	ការមកដល់	/əˈraɪ.vəl/
-Art	សិល្បៈ	/ɑːrt/
-Article	អត្ថបទ	/ˈɑːr.tɪ.kəl/
-Artist	សិល្បករ	/ˈɑːr.tɪst/
-Aspect	ទិដ្ឋភាព	/ˈæs.pekt/
-Assignment	កិច្ចការ	/əˈsaɪn.mənt/
-Assistance	ជំនួយ	/əˈsɪs.təns/
-Atmosphere	បរិយាកាស	/ˈæt.mə.sfɪr/
-Attention	ការយកចិត្តទុកដាក់	/əˈten.ʃən/
-Audience	ទស្សនិកជន	/ˈɑː.di.əns/
-Author	អ្នកនិពន្ធ	/ˈɑː.θər/
-Authority	អាជ្ញាធរ	/əˈθɔːr.ə.ti/
-Award	រង្វាន់	/əˈwɔːrd/
-Awareness	ការយល់ដឹង	/əˈwer.nəs/
-Autobiography	ប្រវត្តិរូប/រឿងរ៉ាវជីវិត	/ˌɔː.t̬ə.baɪˈɑː.ɡrə.fi/
+Ability	សមត្ថភាព	/əˈbɪləti/	N.
+Analyze	វិភាគ	/ˈænə.laɪz/	V.
+Arbitrary	មិនមានមូលដ្ឋានច្បាស់	/ˈɑːrbɪtrəri/	Adj.
+Approximately	ប្រហែល	/əˈprɑːksɪmətli/	Adv.
+Afghanistan	អាហ្វហ្គានីស្ថាន	/æfˈɡæn.ɪ.stæn/	N.
+Access	ការចូលប្រើ	/ˈæk.ses/	N.
+Accident	គ្រោះថ្នាក់	/ˈæk.sɪ.dənt/	N.
+Accountability	ភាពទទួលខុសត្រូវ	/əˌkaʊn.təˈbɪl.ə.ti/	N.
+Achievement	សមិទ្ធផល	/əˈtʃiːv.mənt/	N.
+Action	សកម្មភាព	/ˈæk.ʃən/	N.
+Activism	សកម្មភាពតវ៉ា	/ˈæk.tɪ.vɪ.zəm/	N.
+Activity	សកម្មភាព	/ækˈtɪv.ə.ti/	N.
+Adaptation	ការសម្របខ្លួន	/ˌæd.əpˈteɪ.ʃən/	N.
+Addition	ការបន្ថែម	/əˈdɪʃ.ən/	N.
+Address	អាសយដ្ឋាន	/əˈdres/	N.
+Administration	រដ្ឋបាល	/ədˌmɪn.ɪˈstreɪ.ʃən/	N.
+Advantage	អត្ថប្រយោជន៍	/ədˈvɑːn.tɪdʒ/	N.
+Adventure	ការផ្សងព្រេង	/ədˈven.tʃər/	N.
+Advertisement	ការផ្សព្វផ្សាយ	/ədˈvɜːr.tɪs.mənt/	N.
+Advice	ដំបូន្មាន	/ədˈvaɪs/	N.
+Advisor	អ្នកប្រឹក្សា	/ədˈvaɪ.zər/	N.
+Advocate	អ្នកគាំទ្រ	/ˈæd.və.keɪt/	N.
+Age	អាយុ	/eɪdʒ/	N.
+Agreement	កិច្ចព្រមព្រៀង	/əˈɡriː.mənt/	N.
+Agriculture	កសិកម្ម	/ˈæɡ.rɪ.kʌl.tʃər/	N.
+Aid	ជំនួយ	/eɪd/	N.
+Air	ខ្យល់	/er/	N.
+Airline	ក្រុមហ៊ុនអាកាសចរណ៍	/ˈer.laɪn/	N.
+Airport	អាកាសយានដ្ឋាន	/ˈer.pɔːrt/	N.
+Alcohol	ស្រា	/ˈæl.kə.hɔːl/	N.
+Alliance	សម្ព័ន្ធភាព	/əˈlaɪ.əns/	N.
+Ambassador	ឯកអគ្គរដ្ឋទូត	/æmˈbæs.ə.dər/	N.
+Ambition	បំណងប្រាថ្នា	/æmˈbɪʃ.ən/	N.
+Ambitious	មានបំណងខ្ពស់	/æmˈbɪʃ.əs/	Adj.
+Amendment	វិសោធនកម្ម	/əˈmend.mənt/	N.
+Amount	ចំនួន	/əˈmaʊnt/	N.
+Analysis	ការវិភាគ	/əˈnæl.ə.sɪs/	N.
+Anger	ភាពខឹង	/ˈæŋ.ɡər/	N.
+Animal	សត្វ	/ˈæn.ɪ.məl/	N.
+Anniversary	ខួប	/ˌæn.əˈvɝː.sə.ri/	N.
+Answer	ចម្លើយ	/ˈæn.sər/	N.
+Anxiety	ការព្រួយបារម្ភ	/æŋˈzaɪ.ə.ti/	N.
+Apartment	អាផាតមិន	/əˈpɑːrt.mənt/	N.
+Appearance	រូបរាង	/əˈpɪr.əns/	N.
+Application	ពាក្យសុំ/កម្មវិធី	/ˌæp.lɪˈkeɪ.ʃən/	N.
+Appointment	ការណាត់ជួប	/əˈpɔɪnt.mənt/	N.
+Approval	ការអនុម័ត	/əˈpruː.vəl/	N.
+Area	តំបន់	/ˈer.i.ə/	N.
+Argument	ការប្រកែក	/ˈɑːr.ɡjə.mənt/	N.
+Army	កងទ័ព	/ˈɑːr.mi/	N.
+Arrival	ការមកដល់	/əˈraɪ.vəl/	N.
+Art	សិល្បៈ	/ɑːrt/	N.
+Article	អត្ថបទ	/ˈɑːr.tɪ.kəl/	N.
+Artist	សិល្បករ	/ˈɑːr.tɪst/	N.
+Aspect	ទិដ្ឋភាព	/ˈæs.pekt/	N.
+Assignment	កិច្ចការ	/əˈsaɪn.mənt/	N.
+Assistance	ជំនួយ	/əˈsɪs.təns/	N.
+Atmosphere	បរិយាកាស	/ˈæt.mə.sfɪr/	N.
+Attention	ការយកចិត្តទុកដាក់	/əˈten.ʃən/	N.
+Audience	ទស្សនិកជន	/ˈɑː.di.əns/	N.
+Author	អ្នកនិពន្ធ	/ˈɑː.θər/	N.
+Authority	អាជ្ញាធរ	/əˈθɔːr.ə.ti/	N.
+Award	រង្វាន់	/əˈwɔːrd/	N.
+Awareness	ការយល់ដឹង	/əˈwer.nəs/	N.
+Autobiography	ប្រវត្តិរូប/រឿងរ៉ាវជីវិត	/ˌɔː.t̬ə.baɪˈɑː.ɡrə.fi/	N.
 
   【 B 】
-Bailout	ការជួយសង្គ្រោះហិរញ្ញវត្ថុ	/ˈbeɪ.laʊt/
-Baby	ទារក	/ˈbeɪ.bi/
-Back	ខ្នង	/bæk/
-Background	ប្រវត្តិ	/ˈbæk.ɡraʊnd/
-Bacteria	បាក់តេរី	/bækˈtɪr.i.ə/
-Balance	តុល្យភាព	/ˈbæl.əns/
-Ballot	សន្លឹកបោះឆ្នោត	/ˈbæl.ət/
-Bankruptcy	ការបែកបាក់ហិរញ្ញវត្ថុ	/ˈbæŋ.krəpt.si/
-Beauty	សម្រស់	/ˈbjuː.ti/
-Beginning	ការចាប់ផ្តើម	/bɪˈɡɪn.ɪŋ/
-Behavior	អាកប្បកិរិយា	/bɪˈheɪ.vjər/
-Belief	ជំនឿ	/bɪˈliːf/
-Benefit	អត្ថប្រយោជន៍	/ˈben.ə.fɪt/
-Bipartisan	ពីរគណបក្ស	/baɪˈpɑːr.tɪ.zən/
-Body	រាងកាយ	/ˈbɑː.di/
-Bonus	ប្រាក់បន្ថែម	/ˈboʊ.nəs/
-Book	សៀវភៅ	/bʊk/
-Boy	ក្មេងប្រុស	/bɔɪ/
-Brain	ខួរក្បាល	/breɪn/
-Bread	នំប៉័ង	/bred/
-Brother	បងប្រុស/ប្អូនប្រុស	/ˈbrʌð.ər/
-Budget	ថវិកា	/ˈbʌdʒ.ɪt/
-Building	អគារ	/ˈbɪl.dɪŋ/
-Business	អាជីវកម្ម	/ˈbɪz.nəs/
-Birtherism	ទ្រឹស្តីកំណើត	/ˈbɝː.ðɚ.ɪ.zəm/
+Bailout	ការជួយសង្គ្រោះហិរញ្ញវត្ថុ	/ˈbeɪ.laʊt/	N.
+Baby	ទារក	/ˈbeɪ.bi/	N.
+Back	ខ្នង	/bæk/	N.
+Background	ប្រវត្តិ	/ˈbæk.ɡraʊnd/	N.
+Bacteria	បាក់តេរី	/bækˈtɪr.i.ə/	N.
+Balance	តុល្យភាព	/ˈbæl.əns/	N.
+Ballot	សន្លឹកបោះឆ្នោត	/ˈbæl.ət/	N.
+Bankruptcy	ការបែកបាក់ហិរញ្ញវត្ថុ	/ˈbæŋ.krəpt.si/	N.
+Beauty	សម្រស់	/ˈbjuː.ti/	N.
+Beginning	ការចាប់ផ្តើម	/bɪˈɡɪn.ɪŋ/	N.
+Behavior	អាកប្បកិរិយា	/bɪˈheɪ.vjər/	N.
+Belief	ជំនឿ	/bɪˈliːf/	N.
+Benefit	អត្ថប្រយោជន៍	/ˈben.ə.fɪt/	N.
+Bipartisan	ពីរគណបក្ស	/baɪˈpɑːr.tɪ.zən/	Adj.
+Body	រាងកាយ	/ˈbɑː.di/	N.
+Bonus	ប្រាក់បន្ថែម	/ˈboʊ.nəs/	N.
+Book	សៀវភៅ	/bʊk/	N.
+Boy	ក្មេងប្រុស	/bɔɪ/	N.
+Brain	ខួរក្បាល	/breɪn/	N.
+Bread	នំប៉័ង	/bred/	N.
+Brother	បងប្រុស/ប្អូនប្រុស	/ˈbrʌð.ər/	N.
+Budget	ថវិកា	/ˈbʌdʒ.ɪt/	N.
+Building	អគារ	/ˈbɪl.dɪŋ/	N.
+Business	អាជីវកម្ម	/ˈbɪz.nəs/	N.
+Birtherism	ទ្រឹស្តីកំណើត	/ˈbɝː.ðɚ.ɪ.zəm/	N.
 
   【 C 】
-Cabinet	គណៈរដ្ឋមន្ត្រី	/ˈkæb.ə.nət/
-Camera	កាមេរ៉ា	/ˈkæm.rə/
-Campaign	ការឃោសនា	/kæmˈpeɪn/
-Candidate	បេក្ខជន	/ˈkæn.dɪ.deɪt/
-Capital	រាជធានី/វត្ថុធន	/ˈkæp.ɪ.təl/
-Care	ការថែទាំ	/ker/
-Career	មុខរបរ	/kəˈrɪr/
-Case	ករណី	/keɪs/
-Catastrophe	វិបត្តិធ្ងន់ធ្ងរ	/kəˈtæs.trə.fi/
-Category	ប្រភេទ	/ˈkæt.ə.ɡɔːr.i/
-Cause	មូលហេតុ	/kɔːz/
-Ceasefire	ការបញ្ឈប់បាញ់ប្រហារ	/ˈsiːs.faɪr/
-Celebration	ការប្រារព្ធពិធី	/ˌsel.əˈbreɪ.ʃən/
-Center	មជ្ឈមណ្ឌល	/ˈsen.tər/
-Century	សតវត្សរ៍	/ˈsen.tʃər.i/
-Ceremony	ពិធី	/ˈser.ə.moʊ.ni/
-Challenge	ការលំបាក	/ˈtʃæl.ɪndʒ/
-Chance	ឱកាស	/tʃæns/
-Character	អត្តចរិត	/ˈkær.ək.tər/
-Charity	សប្បុរសធម៌	/ˈtʃer.ə.ti/
-Child	កុមារ	/tʃaɪld/
-Choice	ជម្រើស	/tʃɔɪs/
-Church	វិហារ	/tʃɝːtʃ/
-Citizen	ប្រជាពលរដ្ឋ	/ˈsɪt̬.ə.zən/
-Citizenship	ការជាជាតិ	/ˈsɪt̬.ə.zən.ʃɪp/
-City	ទីក្រុង	/ˈsɪt̬.i/
-Class	ថ្នាក់	/klæs/
-Climate	អាកាសធាតុ	/ˈklaɪ.mət/
-Clinic	គ្លីនិក	/ˈklɪn.ɪk/
-Coalition	សម្ព័ន្ធភាព	/ˌkoʊ.əˈlɪʃ.ən/
-Collaboration	ការសហការ	/kəˌlæb.əˈreɪ.ʃən/
-College	មហាវិទ្យាល័យ	/ˈkɑː.lɪdʒ/
-Comment	មតិយោបល់	/ˈkɑː.ment/
-Commitment	ការប្តេជ្ញាចិត្ត	/kəˈmɪt.mənt/
-Communication	ការទំនាក់ទំនង	/kəˌmjuː.nəˈkeɪ.ʃən/
-Community	សហគមន៍	/kəˈmjuː.nə.ti/
-Company	ក្រុមហ៊ុន	/ˈkʌm.pə.ni/
-Compensation	ការប្រាក់ឈ្នួល	/ˌkɑːm.pənˈseɪ.ʃən/
-Competition	ការប្រកួតប្រជែង	/ˌkɑːm.pəˈtɪʃ.ən/
-Complaint	ការតវ៉ា	/kəmˈpleɪnt/
-Compliance	ការអនុវត្តតាម	/kəmˈplaɪ.əns/
-Compromise	ការសម្របសម្រួល	/ˈkɑːm.prə.maɪz/
-Computer	កុំព្យូទ័រ	/kəmˈpjuː.tər/
-Conclusion	ចុងក្រោយ	/kənˈkluː.ʒən/
-Condition	លក្ខខណ្ឌ	/kənˈdɪʃ.ən/
-Confidence	ការជឿជាក់	/ˈkɑːn.fə.dəns/
-Confident	មានទំនុកចិត្ត	/ˈkɑːn.fə.dənt/
-Conflict	ភាពជម្លោះ	/ˈkɑːn.flɪkt/
-Congress	សភា	/ˈkɑːŋ.ɡres/
-Connection	ការតភ្ជាប់	/kəˈnek.ʃən/
-Constituency	តំបន់បោះឆ្នោត	/kənˈstɪtʃ.u.ən.si/
-Construction	ការសាងសង់	/kənˈstrʌk.ʃən/
-Contact	ទំនាក់ទំនង	/ˈkɑːn.tækt/
-Content	មាតិកា	/ˈkɑːn.tent/
-Contract	កិច្ចសន្យា	/ˈkɑːn.trækt/
-Contribution	ការចូលរួមចំណែក	/ˌkɑːn.trəˈbjuː.ʃən/
-Control	ការគ្រប់គ្រង	/kənˈtroʊl/
-Controversy	ជម្លោះសាធារណៈ	/ˈkɑːn.trə.vɝː.si/
-Conversation	ការសន្ទនា	/ˌkɑːn.vərˈseɪ.ʃən/
-Convention	កិច្ចប្រជុំ/ក្រម	/kənˈven.ʃən/
-Cooperation	ការសហការ	/koʊˌɑː.pəˈreɪ.ʃən/
-Cost	តម្លៃចំណាយ	/kɔːst/
-Country	ប្រទេស	/ˈkʌn.tri/
-Courage	ភាពក្លាហាន	/ˈkɝː.ɪdʒ/
-Course	វគ្គសិក្សា	/kɔːrs/
-Coverage	ការគ្របដណ្តប់	/ˈkʌv.ɚ.ɪdʒ/
-Credibility	ភាពជឿជាក់	/ˌkred.əˈbɪl.ə.t̬i/
-Crisis	វិបត្តិ	/ˈkraɪ.sɪs/
-Culture	វប្បធម៌	/ˈkʌl.tʃər/
-Currency	រូបិយប័ណ្ណ	/ˈkɝː.ən.si/
-Curriculum	បរិវេណមុខវិជ្ជា	/kəˈrɪk.jə.ləm/
-Customer	អតិថិជន	/ˈkʌs.tə.mər/
+Cabinet	គណៈរដ្ឋមន្ត្រី	/ˈkæb.ə.nət/	N.
+Camera	កាមេរ៉ា	/ˈkæm.rə/	N.
+Campaign	ការឃោសនា	/kæmˈpeɪn/	N.
+Candidate	បេក្ខជន	/ˈkæn.dɪ.deɪt/	N.
+Capital	រាជធានី/វត្ថុធន	/ˈkæp.ɪ.təl/	N.
+Care	ការថែទាំ	/ker/	N.
+Career	មុខរបរ	/kəˈrɪr/	N.
+Case	ករណី	/keɪs/	N.
+Catastrophe	វិបត្តិធ្ងន់ធ្ងរ	/kəˈtæs.trə.fi/	N.
+Category	ប្រភេទ	/ˈkæt.ə.ɡɔːr.i/	N.
+Cause	មូលហេតុ	/kɔːz/	N.
+Ceasefire	ការបញ្ឈប់បាញ់ប្រហារ	/ˈsiːs.faɪr/	N.
+Celebration	ការប្រារព្ធពិធី	/ˌsel.əˈbreɪ.ʃən/	N.
+Center	មជ្ឈមណ្ឌល	/ˈsen.tər/	N.
+Century	សតវត្សរ៍	/ˈsen.tʃər.i/	N.
+Ceremony	ពិធី	/ˈser.ə.moʊ.ni/	N.
+Challenge	ការលំបាក	/ˈtʃæl.ɪndʒ/	N.
+Chance	ឱកាស	/tʃæns/	N.
+Character	អត្តចរិត	/ˈkær.ək.tər/	N.
+Charity	សប្បុរសធម៌	/ˈtʃer.ə.ti/	N.
+Child	កុមារ	/tʃaɪld/	N.
+Choice	ជម្រើស	/tʃɔɪs/	N.
+Church	វិហារ	/tʃɝːtʃ/	N.
+Citizen	ប្រជាពលរដ្ឋ	/ˈsɪt̬.ə.zən/	N.
+Citizenship	ការជាជាតិ	/ˈsɪt̬.ə.zən.ʃɪp/	N.
+City	ទីក្រុង	/ˈsɪt̬.i/	N.
+Class	ថ្នាក់	/klæs/	N.
+Climate	អាកាសធាតុ	/ˈklaɪ.mət/	N.
+Clinic	គ្លីនិក	/ˈklɪn.ɪk/	N.
+Coalition	សម្ព័ន្ធភាព	/ˌkoʊ.əˈlɪʃ.ən/	N.
+Collaboration	ការសហការ	/kəˌlæb.əˈreɪ.ʃən/	N.
+College	មហាវិទ្យាល័យ	/ˈkɑː.lɪdʒ/	N.
+Comment	មតិយោបល់	/ˈkɑː.ment/	N.
+Commitment	ការប្តេជ្ញាចិត្ត	/kəˈmɪt.mənt/	N.
+Communication	ការទំនាក់ទំនង	/kəˌmjuː.nəˈkeɪ.ʃən/	N.
+Community	សហគមន៍	/kəˈmjuː.nə.ti/	N.
+Company	ក្រុមហ៊ុន	/ˈkʌm.pə.ni/	N.
+Compensation	ការប្រាក់ឈ្នួល	/ˌkɑːm.pənˈseɪ.ʃən/	N.
+Competition	ការប្រកួតប្រជែង	/ˌkɑːm.pəˈtɪʃ.ən/	N.
+Complaint	ការតវ៉ា	/kəmˈpleɪnt/	N.
+Compliance	ការអនុវត្តតាម	/kəmˈplaɪ.əns/	N.
+Compromise	ការសម្របសម្រួល	/ˈkɑːm.prə.maɪz/	N.
+Computer	កុំព្យូទ័រ	/kəmˈpjuː.tər/	N.
+Conclusion	ចុងក្រោយ	/kənˈkluː.ʒən/	N.
+Condition	លក្ខខណ្ឌ	/kənˈdɪʃ.ən/	N.
+Confidence	ការជឿជាក់	/ˈkɑːn.fə.dəns/	N.
+Confident	មានទំនុកចិត្ត	/ˈkɑːn.fə.dənt/	Adj.
+Conflict	ភាពជម្លោះ	/ˈkɑːn.flɪkt/	N.
+Congress	សភា	/ˈkɑːŋ.ɡres/	N.
+Connection	ការតភ្ជាប់	/kəˈnek.ʃən/	N.
+Constituency	តំបន់បោះឆ្នោត	/kənˈstɪtʃ.u.ən.si/	N.
+Construction	ការសាងសង់	/kənˈstrʌk.ʃən/	N.
+Contact	ទំនាក់ទំនង	/ˈkɑːn.tækt/	N.
+Content	មាតិកា	/ˈkɑːn.tent/	N.
+Contract	កិច្ចសន្យា	/ˈkɑːn.trækt/	N.
+Contribution	ការចូលរួមចំណែក	/ˌkɑːn.trəˈbjuː.ʃən/	N.
+Control	ការគ្រប់គ្រង	/kənˈtroʊl/	N.
+Controversy	ជម្លោះសាធារណៈ	/ˈkɑːn.trə.vɝː.si/	N.
+Conversation	ការសន្ទនា	/ˌkɑːn.vərˈseɪ.ʃən/	N.
+Convention	កិច្ចប្រជុំ/ក្រម	/kənˈven.ʃən/	N.
+Cooperation	ការសហការ	/koʊˌɑː.pəˈreɪ.ʃən/	N.
+Cost	តម្លៃចំណាយ	/kɔːst/	N.
+Country	ប្រទេស	/ˈkʌn.tri/	N.
+Courage	ភាពក្លាហាន	/ˈkɝː.ɪdʒ/	N.
+Course	វគ្គសិក្សា	/kɔːrs/	N.
+Coverage	ការគ្របដណ្តប់	/ˈkʌv.ɚ.ɪdʒ/	N.
+Credibility	ភាពជឿជាក់	/ˌkred.əˈbɪl.ə.t̬i/	N.
+Crisis	វិបត្តិ	/ˈkraɪ.sɪs/	N.
+Culture	វប្បធម៌	/ˈkʌl.tʃər/	N.
+Currency	រូបិយប័ណ្ណ	/ˈkɝː.ən.si/	N.
+Curriculum	បរិវេណមុខវិជ្ជា	/kəˈrɪk.jə.ləm/	N.
+Customer	អតិថិជន	/ˈkʌs.tə.mər/	N.
 
   【 D 】
-Data	ទិន្នន័យ	/ˈdeɪ.tə/
-Day	ថ្ងៃ	/deɪ/
-Debate	ការពិភាក្សា	/dɪˈbeɪt/
-Debt	បំណុល	/det/
-Decision	ការសម្រេចចិត្ត	/dɪˈsɪʒ.ən/
-Defense	ការការពារ	/dɪˈfens/
-Deficit	កង្វះថវិកា	/ˈdef.ə.sɪt/
-Degree	សញ្ញាប័ត្រ	/dɪˈɡriː/
-Delegate	អ្នកតំណាង	/ˈdel.ə.ɡət/
-Delivery	ការដឹកជញ្ជូន	/dɪˈlɪv.ər.i/
-Demand	តម្រូវការ	/dɪˈmænd/
-Democracy	ប្រជាធិបតេយ្យ	/dɪˈmɑː.krə.si/
-Department	ផ្នែក	/dɪˈpɑːrt.mənt/
-Design	ការរចនា	/dɪˈzaɪn/
-Detail	ព័ត៌មានលម្អិត	/ˈdiː.teɪl/
-Development	ការអភិវឌ្ឍ	/dɪˈvel.əp.mənt/
-Device	ឧបករណ៍	/dɪˈvaɪs/
-Dialogue	សន្ទនា	/ˈdaɪ.ə.lɔːɡ/
-Difference	ភាពខុសគ្នា	/ˈdɪf.ər.əns/
-Difficulty	ការលំបាក	/ˈdɪf.ə.kəl.ti/
-Diplomacy	ការទូត	/dɪˈploʊ.mə.si/
-Direction	ទិសដៅ	/dəˈrek.ʃən/
-Director	នាយក	/dəˈrek.tər/
-Disaster	គ្រោះមហន្តរាយ	/dɪˈzæs.tər/
-Discipline	វិន័យ	/ˈdɪs.ə.plɪn/
-Discussion	ការពិភាក្សា	/dɪˈskʌʃ.ən/
-Disease	ជំងឺ	/dɪˈziːz/
-Distance	ចម្ងាយ	/ˈdɪs.təns/
-Distribution	ការចែកចាយ	/ˌdɪs.trəˈbjuː.ʃən/
-District	ស្រុក/ខណ្ឌ	/ˈdɪs.trɪkt/
-Diversity	ភាពចម្រុះ	/dɪˈvɝː.sə.t̬i/
-Doctor	វេជ្ជបណ្ឌិត	/ˈdɑːk.tər/
-Document	ឯកសារ	/ˈdɑː.kjə.mənt/
-Dream	សុបិន	/driːm/
-Division	ការបែកចែក/ភាពខ្វែងគ្នា	/dɪˈvɪʒ.ən/
+Data	ទិន្នន័យ	/ˈdeɪ.tə/	N.
+Day	ថ្ងៃ	/deɪ/	N.
+Debate	ការពិភាក្សា	/dɪˈbeɪt/	N.
+Debt	បំណុល	/det/	N.
+Decision	ការសម្រេចចិត្ត	/dɪˈsɪʒ.ən/	N.
+Defense	ការការពារ	/dɪˈfens/	N.
+Deficit	កង្វះថវិកា	/ˈdef.ə.sɪt/	N.
+Degree	សញ្ញាប័ត្រ	/dɪˈɡriː/	N.
+Delegate	អ្នកតំណាង	/ˈdel.ə.ɡət/	N.
+Delivery	ការដឹកជញ្ជូន	/dɪˈlɪv.ər.i/	N.
+Demand	តម្រូវការ	/dɪˈmænd/	N.
+Democracy	ប្រជាធិបតេយ្យ	/dɪˈmɑː.krə.si/	N.
+Department	ផ្នែក	/dɪˈpɑːrt.mənt/	N.
+Design	ការរចនា	/dɪˈzaɪn/	N.
+Detail	ព័ត៌មានលម្អិត	/ˈdiː.teɪl/	N.
+Development	ការអភិវឌ្ឍ	/dɪˈvel.əp.mənt/	N.
+Device	ឧបករណ៍	/dɪˈvaɪs/	N.
+Dialogue	សន្ទនា	/ˈdaɪ.ə.lɔːɡ/	N.
+Difference	ភាពខុសគ្នា	/ˈdɪf.ər.əns/	N.
+Difficulty	ការលំបាក	/ˈdɪf.ə.kəl.ti/	N.
+Diplomacy	ការទូត	/dɪˈploʊ.mə.si/	N.
+Direction	ទិសដៅ	/dəˈrek.ʃən/	N.
+Director	នាយក	/dəˈrek.tər/	N.
+Disaster	គ្រោះមហន្តរាយ	/dɪˈzæs.tər/	N.
+Discipline	វិន័យ	/ˈdɪs.ə.plɪn/	N.
+Discussion	ការពិភាក្សា	/dɪˈskʌʃ.ən/	N.
+Disease	ជំងឺ	/dɪˈziːz/	N.
+Distance	ចម្ងាយ	/ˈdɪs.təns/	N.
+Distribution	ការចែកចាយ	/ˌdɪs.trəˈbjuː.ʃən/	N.
+District	ស្រុក/ខណ្ឌ	/ˈdɪs.trɪkt/	N.
+Diversity	ភាពចម្រុះ	/dɪˈvɝː.sə.t̬i/	N.
+Doctor	វេជ្ជបណ្ឌិត	/ˈdɑːk.tər/	N.
+Document	ឯកសារ	/ˈdɑː.kjə.mənt/	N.
+Dream	សុបិន	/driːm/	N.
+Division	ការបែកចែក/ភាពខ្វែងគ្នា	/dɪˈvɪʒ.ən/	N.
 
   【 E 】
-Economy	សេដ្ឋកិច្ច	/ɪˈkɑː.nə.mi/
-Education	ការអប់រំ	/ˌedʒ.əˈkeɪ.ʃən/
-Effect	ផលប៉ះពាល់	/ɪˈfekt/
-Effort	ការខិតខំ	/ˈef.ərt/
-Election	ការបោះឆ្នោត	/ɪˈlek.ʃən/
-Emergency	អាសន្នភាព	/ɪˈmɝː.dʒən.si/
-Employee	និយោជិត	/ɪmˈplɔɪ.iː/
-Employer	និយោជក	/ɪmˈplɔɪ.ər/
-Employment	ការងារ	/ɪmˈplɔɪ.mənt/
-Endorsement	ការគាំទ្រផ្លូវការ	/ɪnˈdɔːrs.mənt/
-Energy	ថាមពល	/ˈen.ər.dʒi/
-Enterprise	សហគ្រាស	/ˈen.t̬ɚ.praɪz/
-Environment	បរិស្ថាន	/ɪnˈvaɪ.rən.mənt/
-Equality	សមភាព	/ɪˈkwɑː.lə.ti/
-Equipment	ឧបករណ៍	/ɪˈkwɪp.mənt/
-Equity	ភាពស្មើភាព	/ˈek.wə.ti/
-Error	កំហុស	/ˈer.ər/
-Ethics	គោលការណ៍សីលធម៌	/ˈeθ.ɪks/
-Event	ព្រឹត្តិការណ៍	/ɪˈvent/
-Evidence	ភស្តុតាង	/ˈev.ɪ.dəns/
-Example	ឧទាហរណ៍	/ɪɡˈzæm.pəl/
-Executive	ស្ថាប័នប្រតិបត្តិ	/ɪɡˈzek.jə.t̬ɪv/
-Expenditure	ចំណាយ	/ɪkˈspen.də.tʃɚ/
-Experience	បទពិសោធន៍	/ɪkˈspɪr.i.əns/
-Experiment	ការពិសោធន៍	/ɪkˈsper.ə.mənt/
-Expert	អ្នកជំនាញ	/ˈek.spɝːt/
+Economy	សេដ្ឋកិច្ច	/ɪˈkɑː.nə.mi/	N.
+Education	ការអប់រំ	/ˌedʒ.əˈkeɪ.ʃən/	N.
+Effect	ផលប៉ះពាល់	/ɪˈfekt/	N.
+Effort	ការខិតខំ	/ˈef.ərt/	N.
+Election	ការបោះឆ្នោត	/ɪˈlek.ʃən/	N.
+Emergency	អាសន្នភាព	/ɪˈmɝː.dʒən.si/	N.
+Employee	និយោជិត	/ɪmˈplɔɪ.iː/	N.
+Employer	និយោជក	/ɪmˈplɔɪ.ər/	N.
+Employment	ការងារ	/ɪmˈplɔɪ.mənt/	N.
+Endorsement	ការគាំទ្រផ្លូវការ	/ɪnˈdɔːrs.mənt/	N.
+Energy	ថាមពល	/ˈen.ər.dʒi/	N.
+Enterprise	សហគ្រាស	/ˈen.t̬ɚ.praɪz/	N.
+Environment	បរិស្ថាន	/ɪnˈvaɪ.rən.mənt/	N.
+Equality	សមភាព	/ɪˈkwɑː.lə.ti/	N.
+Equipment	ឧបករណ៍	/ɪˈkwɪp.mənt/	N.
+Equity	ភាពស្មើភាព	/ˈek.wə.ti/	N.
+Error	កំហុស	/ˈer.ər/	N.
+Ethics	គោលការណ៍សីលធម៌	/ˈeθ.ɪks/	N.
+Event	ព្រឹត្តិការណ៍	/ɪˈvent/	N.
+Evidence	ភស្តុតាង	/ˈev.ɪ.dəns/	N.
+Example	ឧទាហរណ៍	/ɪɡˈzæm.pəl/	N.
+Executive	ស្ថាប័នប្រតិបត្តិ	/ɪɡˈzek.jə.t̬ɪv/	N.
+Expenditure	ចំណាយ	/ɪkˈspen.də.tʃɚ/	N.
+Experience	បទពិសោធន៍	/ɪkˈspɪr.i.əns/	N.
+Experiment	ការពិសោធន៍	/ɪkˈsper.ə.mənt/	N.
+Expert	អ្នកជំនាញ	/ˈek.spɝːt/	N.
 
   【 F 】
-Failure	ការបរាជ័យ	/ˈfeɪ.ljər/
-Fairness	ភាពយុត្តិធម៌	/ˈfer.nəs/
-Family	គ្រួសារ	/ˈfæm.ə.li/
-Father	ឪពុក	/ˈfɑː.ðər/
-Fear	ភាពភ័យ	/fɪr/
-Feature	លក្ខណៈពិសេស	/ˈfiː.tʃər/
-Feedback	មតិយោបល់ត្រឡប់	/ˈfiːd.bæk/
-Feeling	អារម្មណ៍	/ˈfiː.lɪŋ/
-Field	វាល	/fiːld/
-Filibuster	ការពន្យារពេលច្បាប់ក្នុងសភា	/ˈfɪl.ə.bʌs.tɚ/
-Finance	ហិរញ្ញវត្ថុ	/ˈfaɪ.næns/
-Fire	ភ្លើង	/faɪr/
-Fitness	សុខភាពរាងកាយ	/ˈfɪt.nəs/
-Focus	ការផ្តោតអារម្មណ៍	/ˈfoʊ.kəs/
-Food	អាហារ	/fuːd/
-Force	កម្លាំង	/fɔːrs/
-Freedom	សេរីភាព	/ˈfriː.dəm/
-Friend	មិត្ត	/frend/
-Future	អនាគត	/ˈfjuː.tʃər/
+Failure	ការបរាជ័យ	/ˈfeɪ.ljər/	N.
+Fairness	ភាពយុត្តិធម៌	/ˈfer.nəs/	N.
+Family	គ្រួសារ	/ˈfæm.ə.li/	N.
+Father	ឪពុក	/ˈfɑː.ðər/	N.
+Fear	ភាពភ័យ	/fɪr/	N.
+Feature	លក្ខណៈពិសេស	/ˈfiː.tʃər/	N.
+Feedback	មតិយោបល់ត្រឡប់	/ˈfiːd.bæk/	N.
+Feeling	អារម្មណ៍	/ˈfiː.lɪŋ/	N.
+Field	វាល	/fiːld/	N.
+Filibuster	ការពន្យារពេលច្បាប់ក្នុងសភា	/ˈfɪl.ə.bʌs.tɚ/	N.
+Finance	ហិរញ្ញវត្ថុ	/ˈfaɪ.næns/	N.
+Fire	ភ្លើង	/faɪr/	N.
+Fitness	សុខភាពរាងកាយ	/ˈfɪt.nəs/	N.
+Focus	ការផ្តោតអារម្មណ៍	/ˈfoʊ.kəs/	N.
+Food	អាហារ	/fuːd/	N.
+Force	កម្លាំង	/fɔːrs/	N.
+Freedom	សេរីភាព	/ˈfriː.dəm/	N.
+Friend	មិត្ត	/frend/	N.
+Future	អនាគត	/ˈfjuː.tʃər/	N.
 
   【 G 】
-Game	ហ្គេម	/ɡeɪm/
-Generation	ជំនាន់	/ˌdʒen.əˈreɪ.ʃən/
-Goal	គោលបំណង	/ɡoʊl/
-Governance	ការគ្រប់គ្រងរដ្ឋ	/ˈɡʌv.ɚ.nəns/
-Government	រដ្ឋាភិបាល	/ˈɡʌv.ɚn.mənt/
-Grassroots	កម្រិតមូលដ្ឋាន	/ˈɡræs.ruːts/
-Grief	ការសោកសៅ	/ɡriːf/
-Group	ក្រុម	/ɡruːp/
-Growth	ការរីកចម្រើន	/ɡroʊθ/
-Guidance	ការណែនាំ	/ˈɡaɪ.dəns/
+Game	ហ្គេម	/ɡeɪm/	N.
+Generation	ជំនាន់	/ˌdʒen.əˈreɪ.ʃən/	N.
+Goal	គោលបំណង	/ɡoʊl/	N.
+Governance	ការគ្រប់គ្រងរដ្ឋ	/ˈɡʌv.ɚ.nəns/	N.
+Government	រដ្ឋាភិបាល	/ˈɡʌv.ɚn.mənt/	N.
+Grassroots	កម្រិតមូលដ្ឋាន	/ˈɡræs.ruːts/	Adj.
+Grief	ការសោកសៅ	/ɡriːf/	N.
+Group	ក្រុម	/ɡruːp/	N.
+Growth	ការរីកចម្រើន	/ɡroʊθ/	N.
+Guidance	ការណែនាំ	/ˈɡaɪ.dəns/	N.
 
   【 H 】
-Happiness	ភាពសប្បាយ	/ˈhæp.i.nəs/
-Heal	ព្យាបាល/សង្គ្រោះ	/hiːl/
-Health	សុខភាព	/helθ/
-Healthcare	សុខាភិបាល	/ˈhelθˌker/
-Hearing	ការស្តាប់សាកសួរ	/ˈhɪr.ɪŋ/
-Heritage	មរតក	/ˈher.ɪ.tɪdʒ/
-History	ប្រវត្តិសាស្ត្រ	/ˈhɪs.tə.ri/
-Honor	កិត្តិយស	/ˈɑː.nɚ/
-Hope	ក្តីសង្ឃឹម	/hoʊp/
-Hospital	មន្ទីរពេទ្យ	/ˈhɑː.spɪ.t̬əl/
-House	ផ្ទះ	/haʊs/
-Human	មនុស្ស	/ˈhjuː.mən/
-Hypothesis	សម្មតិកម្ម	/haɪˈpɑː.θə.sɪs/
+Happiness	ភាពសប្បាយ	/ˈhæp.i.nəs/	N.
+Heal	ព្យាបាល/សង្គ្រោះ	/hiːl/	N.
+Health	សុខភាព	/helθ/	N.
+Healthcare	សុខាភិបាល	/ˈhelθˌker/	N.
+Hearing	ការស្តាប់សាកសួរ	/ˈhɪr.ɪŋ/	N.
+Heritage	មរតក	/ˈher.ɪ.tɪdʒ/	N.
+History	ប្រវត្តិសាស្ត្រ	/ˈhɪs.tə.ri/	N.
+Honor	កិត្តិយស	/ˈɑː.nɚ/	N.
+Hope	ក្តីសង្ឃឹម	/hoʊp/	N.
+Hospital	មន្ទីរពេទ្យ	/ˈhɑː.spɪ.t̬əl/	N.
+House	ផ្ទះ	/haʊs/	N.
+Human	មនុស្ស	/ˈhjuː.mən/	N.
+Hypothesis	សម្មតិកម្ម	/haɪˈpɑː.θə.sɪs/	N.
 
   【 I 】
-Idea	គំនិត	/aɪˈdiː.ə/
-Idealistic	មានគំនិតឧត្តមគតិ	/ˌaɪ.di.əˈlɪs.tɪk/
-Identity	អត្តសញ្ញាណ	/aɪˈden.tə.ti/
-Immigration	ការធ្វើអន្តោប្រវេសន៍	/ˌɪm.ɪˈɡreɪ.ʃən/
-Improvement	ការកែលម្អ	/ɪmˈpruːv.mənt/
-Inauguration	ពិធីសម្ពោធដាក់ពាក្យសម្បថ	/ɪˌnɔː.ɡjəˈreɪ.ʃən/
-Inclusion	ការរួមបញ្ចូល	/ɪnˈkluː.ʒən/
-Inclusiveness	ភាពរួមបញ្ចូល	/ɪnˈkluː.sɪv.nəs/
-Income	ចំណូល (optional economic term)	/ˈɪn.kʌm/
-Industry	វិស័យឧស្សាហកម្ម	/ˈɪn.də.stri/
-Inequality	ភាពមិនស្មើភាព	/ˌɪn.ɪˈkwɑː.lə.ti/
-Infection	ការឆ្លងជំងឺ	/ɪnˈfek.ʃən/
-Influence	ឥទ្ធិពល	/ˈɪn.flu.əns/
-Information	ព័ត៌មាន	/ˌɪn.fɚˈmeɪ.ʃən/
-Innovation	នវានុវត្តន៍	/ˌɪn.əˈveɪ.ʃən/
-Integrity	សុចរិតភាព	/ɪnˈteɡ.rə.ti/
-Investment	ការវិនិយោគ	/ɪnˈvest.mənt/
+Idea	គំនិត	/aɪˈdiː.ə/	N.
+Idealistic	មានគំនិតឧត្តមគតិ	/ˌaɪ.di.əˈlɪs.tɪk/	Adj.
+Identity	អត្តសញ្ញាណ	/aɪˈden.tə.ti/	N.
+Immigration	ការធ្វើអន្តោប្រវេសន៍	/ˌɪm.ɪˈɡreɪ.ʃən/	N.
+Improvement	ការកែលម្អ	/ɪmˈpruːv.mənt/	N.
+Inauguration	ពិធីសម្ពោធដាក់ពាក្យសម្បថ	/ɪˌnɔː.ɡjəˈreɪ.ʃən/	N.
+Inclusion	ការរួមបញ្ចូល	/ɪnˈkluː.ʒən/	N.
+Inclusiveness	ភាពរួមបញ្ចូល	/ɪnˈkluː.sɪv.nəs/	N.
+Income	ចំណូល (optional economic term)	/ˈɪn.kʌm/	N.
+Industry	វិស័យឧស្សាហកម្ម	/ˈɪn.də.stri/	N.
+Inequality	ភាពមិនស្មើភាព	/ˌɪn.ɪˈkwɑː.lə.ti/	N.
+Infection	ការឆ្លងជំងឺ	/ɪnˈfek.ʃən/	N.
+Influence	ឥទ្ធិពល	/ˈɪn.flu.əns/	N.
+Information	ព័ត៌មាន	/ˌɪn.fɚˈmeɪ.ʃən/	N.
+Innovation	នវានុវត្តន៍	/ˌɪn.əˈveɪ.ʃən/	N.
+Integrity	សុចរិតភាព	/ɪnˈteɡ.rə.ti/	N.
+Investment	ការវិនិយោគ	/ɪnˈvest.mənt/	N.
 
   【 J 】
-Job	ការងារ	/dʒɑːb/
-Joy	សេចក្តីរីករាយ	/dʒɔɪ/
-Judiciary	ស្ថាប័នតុលាការ	/dʒuːˈdɪʃ.i.er.i/
-Justice	យុត្តិធម៌	/ˈdʒʌs.tɪs/
+Job	ការងារ	/dʒɑːb/	N.
+Joy	សេចក្តីរីករាយ	/dʒɔɪ/	N.
+Judiciary	ស្ថាប័នតុលាការ	/dʒuːˈdɪʃ.i.er.i/	N.
+Justice	យុត្តិធម៌	/ˈdʒʌs.tɪs/	N.
 
   【 K 】
-Knowledge	ចំណេះដឹង	/ˈnɑː.lɪdʒ/
+Knowledge	ចំណេះដឹង	/ˈnɑː.lɪdʒ/	N.
 
   【 L 】
-Labor	កម្លាំងពលកម្ម	/ˈleɪ.bɚ/
-Land	ដី	/lænd/
-Language	ភាសា	/ˈlæŋ.ɡwɪdʒ/
-Law	ច្បាប់	/lɔː/
-Leader	អ្នកដឹកនាំ	/ˈliː.dɚ/
-Leadership	ភាពជាអ្នកដឹកនាំ	/ˈliː.dɚ.ʃɪp/
-Learning	ការសិក្សា	/ˈlɝː.nɪŋ/
-Legacy	មរតក	/ˈleɡ.ə.si/
-Liberal	អ្នកសេរីនិយម	/ˈlɪb.ɚ.əl/
-Liberty	សេរីភាព	/ˈlɪb.ɚ.ti/
-Life	ជីវិត	/laɪf/
-Light	ពន្លឺ	/laɪt/
-Loan	ប្រាក់កម្ចី	/loʊn/
-Lobbyist	អ្នកបញ្ចុះបញ្ចូល	/ˈlɑː.bi.ɪst/
-Loss	ការបាត់បង់	/lɔːs/
-Love	សេចក្តីស្រឡាញ់	/lʌv/
-Loyalty	ភាពស្មោះត្រង់	/ˈlɔɪ.əl.ti/
+Labor	កម្លាំងពលកម្ម	/ˈleɪ.bɚ/	N.
+Land	ដី	/lænd/	N.
+Language	ភាសា	/ˈlæŋ.ɡwɪdʒ/	N.
+Law	ច្បាប់	/lɔː/	N.
+Leader	អ្នកដឹកនាំ	/ˈliː.dɚ/	N.
+Leadership	ភាពជាអ្នកដឹកនាំ	/ˈliː.dɚ.ʃɪp/	N.
+Learning	ការសិក្សា	/ˈlɝː.nɪŋ/	N.
+Legacy	មរតក	/ˈleɡ.ə.si/	N.
+Liberal	អ្នកសេរីនិយម	/ˈlɪb.ɚ.əl/	Adj.
+Liberty	សេរីភាព	/ˈlɪb.ɚ.ti/	N.
+Life	ជីវិត	/laɪf/	N.
+Light	ពន្លឺ	/laɪt/	N.
+Loan	ប្រាក់កម្ចី	/loʊn/	N.
+Lobbyist	អ្នកបញ្ចុះបញ្ចូល	/ˈlɑː.bi.ɪst/	N.
+Loss	ការបាត់បង់	/lɔːs/	N.
+Love	សេចក្តីស្រឡាញ់	/lʌv/	N.
+Loyalty	ភាពស្មោះត្រង់	/ˈlɔɪ.əl.ti/	N.
 
   【 M 】
-Majority	ភាគច្រើន	/məˈdʒɔːr.ə.ti/
-Management	ការគ្រប់គ្រង	/ˈmæn.ɪdʒ.mənt/
-Mandate	អាណត្តិ	/ˈmæn.deɪt/
-Market	ទីផ្សារ	/ˈmɑːr.kɪt/
-Media	ប្រព័ន្ធផ្សព្វផ្សាយ	/ˈmiː.di.ə/
-Mediation	ការសម្របសម្រួលជម្លោះ	/ˌmiː.diˈeɪ.ʃən/
-Medicine	ថ្នាំព្យាបាល	/ˈmed.ə.sɪn/
-Meditation	ការសមាធិ	/ˌmed.əˈteɪ.ʃən/
-Mentor	អ្នកណែនាំ	/ˈmen.tɔːr/
-Minority	ភាគតិច	/maɪˈnɔːr.ə.ti/
-Memoir	ប្រវត្តិរូប/រឿងរ៉ាវជីវិត	/ˈmem.wɑːr/
-Mission	បេសកកម្ម	/ˈmɪʃ.ən/
-Money	ប្រាក់	/ˈmʌn.i/
-Motivation	ការលើកទឹកចិត្ត	/ˌmoʊ.tɪˈveɪ.ʃən/
+Majority	ភាគច្រើន	/məˈdʒɔːr.ə.ti/	N.
+Management	ការគ្រប់គ្រង	/ˈmæn.ɪdʒ.mənt/	N.
+Mandate	អាណត្តិ	/ˈmæn.deɪt/	N.
+Market	ទីផ្សារ	/ˈmɑːr.kɪt/	N.
+Media	ប្រព័ន្ធផ្សព្វផ្សាយ	/ˈmiː.di.ə/	N.
+Mediation	ការសម្របសម្រួលជម្លោះ	/ˌmiː.diˈeɪ.ʃən/	N.
+Medicine	ថ្នាំព្យាបាល	/ˈmed.ə.sɪn/	N.
+Meditation	ការសមាធិ	/ˌmed.əˈteɪ.ʃən/	N.
+Mentor	អ្នកណែនាំ	/ˈmen.tɔːr/	N.
+Minority	ភាគតិច	/maɪˈnɔːr.ə.ti/	N.
+Memoir	ប្រវត្តិរូប/រឿងរ៉ាវជីវិត	/ˈmem.wɑːr/	N.
+Mission	បេសកកម្ម	/ˈmɪʃ.ən/	N.
+Money	ប្រាក់	/ˈmʌn.i/	N.
+Motivation	ការលើកទឹកចិត្ត	/ˌmoʊ.tɪˈveɪ.ʃən/	N.
 
   【 N 】
-Narrative	រឿងរ៉ាវ	/ˈner.ə.t̬ɪv/
-Nation	ប្រទេសជាតិ	/ˈneɪ.ʃən/
-Nature	ធម្មជាតិ	/ˈneɪ.tʃɚ/
-Negotiation	ការចរចា	/nɪˌɡoʊ.ʃiˈeɪ.ʃən/
-News	ព័ត៌មាន	/nuːz/
-Nomination	ការតែងតាំងជាបេក្ខជន	/ˌnɑː.məˈneɪ.ʃən/
-Nurse	នഴ്	/nɝːs/
-Nutrition	អាហារូបត្ថម្ភ	/nuːˈtrɪʃ.ən/
+Narrative	រឿងរ៉ាវ	/ˈner.ə.t̬ɪv/	N.
+Nation	ប្រទេសជាតិ	/ˈneɪ.ʃən/	N.
+Nature	ធម្មជាតិ	/ˈneɪ.tʃɚ/	N.
+Negotiation	ការចរចា	/nɪˌɡoʊ.ʃiˈeɪ.ʃən/	N.
+News	ព័ត៌មាន	/nuːz/	N.
+Nomination	ការតែងតាំងជាបេក្ខជន	/ˌnɑː.məˈneɪ.ʃən/	N.
+Nurse	នഴ്	/nɝːs/	N.
+Nutrition	អាហារូបត្ថម្ភ	/nuːˈtrɪʃ.ən/	N.
 
   【 O 】
-Objective	គោលបំណងជាក់លាក់	/əbˈdʒek.tɪv/
-Observation	ការសង្កេត	/ˌɑːb.zɚˈveɪ.ʃən/
-Obstacle	ឧបសគ្គ	/ˈɑːb.stə.kəl/
-Occupation	មុខរបរ	/ˌɑː.kjəˈpeɪ.ʃən/
-Office	ការិយាល័យ	/ˈɑː.fɪs/
-Operation	ប្រតិបត្តិការ	/ˌɑː.pəˈreɪ.ʃən/
-Opinion	មតិយោបល់	/əˈpɪn.jən/
-Opportunity	ឱកាស	/ˌɑː.pɚˈtuː.nə.t̬i/
-Opposition	ភាពប្រឆាំង	/ˌɑː.pəˈzɪʃ.ən/
-Order	សណ្តាប់ធ្នាប់/ការបញ្ជាទិញ	/ˈɔːr.dɚ/
-Organization	អង្គការ	/ˌɔːr.ɡə.nəˈzeɪ.ʃən/
+Objective	គោលបំណងជាក់លាក់	/əbˈdʒek.tɪv/	N.
+Observation	ការសង្កេត	/ˌɑːb.zɚˈveɪ.ʃən/	N.
+Obstacle	ឧបសគ្គ	/ˈɑːb.stə.kəl/	N.
+Occupation	មុខរបរ	/ˌɑː.kjəˈpeɪ.ʃən/	N.
+Office	ការិយាល័យ	/ˈɑː.fɪs/	N.
+Operation	ប្រតិបត្តិការ	/ˌɑː.pəˈreɪ.ʃən/	N.
+Opinion	មតិយោបល់	/əˈpɪn.jən/	N.
+Opportunity	ឱកាស	/ˌɑː.pɚˈtuː.nə.t̬i/	N.
+Opposition	ភាពប្រឆាំង	/ˌɑː.pəˈzɪʃ.ən/	N.
+Order	សណ្តាប់ធ្នាប់/ការបញ្ជាទិញ	/ˈɔːr.dɚ/	N.
+Organization	អង្គការ	/ˌɔːr.ɡə.nəˈzeɪ.ʃən/	N.
 
   【 P 】
-Pandemic	ជំងឺរាតត្បាត	/pænˈdem.ɪk/
-Parent	ឪពុកម្តាយ	/ˈper.ənt/
-Participation	ការចូលរួម	/pɑːrˌtɪs.əˈpeɪ.ʃən/
-Partisan	មានភាពលំអៀងគណបក្ស	/ˈpɑːr.tə.zən/
-Partnership	ភាពជាដៃគូ	/ˈpɑːrt.nɚ.ʃɪp/
-Patience	ការអត់ធ្មត់	/ˈpeɪ.ʃəns/
-Patriotism	ស្នេហាជាតិ	/ˈpeɪ.tri.ə.tɪ.zəm/
-Peace	សន្តិភាព	/piːs/
-Pension	ប្រាក់បៀវត្ស	/ˈpen.ʃən/
-People	ប្រជាជន	/ˈpiː.pəl/
-Performance	ការសម្តែង	/pɚˈfɔːr.məns/
-Perspective	ទស្សនៈ	/pɚˈspek.tɪv/
-Plan	ផែនការ	/plæn/
-Polarization	ការបែងចែកខ្លាំង	/ˌpoʊ.lər.əˈzeɪ.ʃən/
-Policy	គោលនយោបាយ	/ˈpɑː.lə.si/
-Poverty	ភាពក្រីក្រ	/ˈpɑː.vɚ.t̬i/
-Power	អំណាច	/ˈpaʊ.ɚ/
-President	ប្រធានាធិបតី	/ˈprez.ɪ.dənt/
-Pressure	សម្ពាធ	/ˈpreʃ.ɚ/
-Price	តម្លៃ	/praɪs/
-Principle	គោលការណ៍	/ˈprɪn.sə.pəl/
-Problem	បញ្ហា	/ˈprɑː.bləm/
-Process	ដំណើរការ	/ˈprɑː.ses/
-Product	ផលិតផល	/ˈprɑː.dʌkt/
-Program	កម្មវិធី	/ˈproʊ.ɡræm/
-Progress	ការរីកចម្រើន	/ˈproʊ.ɡres/
-Project	គម្រោង	/ˈprɑː.dʒekt/
-Protection	ការការពារ	/prəˈtek.ʃən/
-Protest	ការតវ៉ា	/ˈproʊ.test/
+Pandemic	ជំងឺរាតត្បាត	/pænˈdem.ɪk/	N.
+Parent	ឪពុកម្តាយ	/ˈper.ənt/	N.
+Participation	ការចូលរួម	/pɑːrˌtɪs.əˈpeɪ.ʃən/	N.
+Partisan	មានភាពលំអៀងគណបក្ស	/ˈpɑːr.tə.zən/	Adj.
+Partnership	ភាពជាដៃគូ	/ˈpɑːrt.nɚ.ʃɪp/	N.
+Patience	ការអត់ធ្មត់	/ˈpeɪ.ʃəns/	N.
+Patriotism	ស្នេហាជាតិ	/ˈpeɪ.tri.ə.tɪ.zəm/	N.
+Peace	សន្តិភាព	/piːs/	N.
+Pension	ប្រាក់បៀវត្ស	/ˈpen.ʃən/	N.
+People	ប្រជាជន	/ˈpiː.pəl/	N.
+Performance	ការសម្តែង	/pɚˈfɔːr.məns/	N.
+Perspective	ទស្សនៈ	/pɚˈspek.tɪv/	N.
+Plan	ផែនការ	/plæn/	N.
+Polarization	ការបែងចែកខ្លាំង	/ˌpoʊ.lər.əˈzeɪ.ʃən/	N.
+Policy	គោលនយោបាយ	/ˈpɑː.lə.si/	N.
+Poverty	ភាពក្រីក្រ	/ˈpɑː.vɚ.t̬i/	N.
+Power	អំណាច	/ˈpaʊ.ɚ/	N.
+President	ប្រធានាធិបតី	/ˈprez.ɪ.dənt/	N.
+Pressure	សម្ពាធ	/ˈpreʃ.ɚ/	N.
+Price	តម្លៃ	/praɪs/	N.
+Principle	គោលការណ៍	/ˈprɪn.sə.pəl/	N.
+Problem	បញ្ហា	/ˈprɑː.bləm/	N.
+Process	ដំណើរការ	/ˈprɑː.ses/	N.
+Product	ផលិតផល	/ˈprɑː.dʌkt/	N.
+Program	កម្មវិធី	/ˈproʊ.ɡræm/	N.
+Progress	ការរីកចម្រើន	/ˈproʊ.ɡres/	N.
+Project	គម្រោង	/ˈprɑː.dʒekt/	N.
+Protection	ការការពារ	/prəˈtek.ʃən/	N.
+Protest	ការតវ៉ា	/ˈproʊ.test/	N.
 
   【 Q 】
-Quality	គុណភាព	/ˈkwɑː.lə.t̬i/
-Question	សំណួរ	/ˈkwes.tʃən/
+Quality	គុណភាព	/ˈkwɑː.lə.t̬i/	N.
+Question	សំណួរ	/ˈkwes.tʃən/	N.
 
   【 R 】
-Race	ការប្រណាំង/ជាតិសាសន៍	/reɪs/
-Rally	ការជួបប្រជុំ	/ˈræl.i/
-Reality	ការពិត	/riˈæl.ə.t̬i/
-Reason	មូលហេតុ	/ˈriː.zən/
-Recession	ភាពធ្លាក់ចុះសេដ្ឋកិច្ច	/rɪˈseʃ.ən/
-Recovery	ការស្តារឡើងវិញ	/rɪˈkʌv.ɚ.i/
-Reform	ការកែទម្រង់	/rɪˈfɔːrm/
-Reformist	អ្នកធ្វើកំណែទម្រង់	/rɪˈfɔːr.mɪst/
-Regulation	បទបញ្ជា	/ˌreɡ.jəˈleɪ.ʃən/
-Relationship	ទំនាក់ទំនង	/rɪˈleɪ.ʃən.ʃɪp/
-Religion	សាសនា	/rɪˈlɪdʒ.ən/
-Report	របាយការណ៍	/rɪˈpɔːrt/
-Representative	តំណាង	/ˌrep.rɪˈzen.tə.t̬ɪv/
-Research	ការស្រាវជ្រាវ	/rɪˈsɝːtʃ/
-Resignation	ការលាលែង	/ˌrez.ɪɡˈneɪ.ʃən/
-Resilience	អត់ធ្មត់ខ្ពស់	/rɪˈzɪl.jəns/
-Resource	ធនធាន	/ˈriː.sɔːrs/
-Respect	ការគោរព	/rɪˈspekt/
-Responsibility	ការទទួលខុសត្រូវ	/rɪˌspɑːn.səˈbɪl.ə.t̬i/
-Revenue	ចំណូល	/ˈrev.ə.nuː/
-Rhetoric	សុន្ទរកថាប្រកបដោយអារម្មណ៍	/ˈret̬.ɚ.ɪk/
-Right	សិទ្ធិ (optional general context)	/raɪt/
-Rights	សិទ្ធិ	/raɪts/
-Risk	ហានិភ័យ	/rɪsk/
-Role	តួនាទី	/roʊl/
-Rule	ច្បាប់	/ruːl/
+Race	ការប្រណាំង/ជាតិសាសន៍	/reɪs/	N.
+Rally	ការជួបប្រជុំ	/ˈræl.i/	N.
+Reality	ការពិត	/riˈæl.ə.t̬i/	N.
+Reason	មូលហេតុ	/ˈriː.zən/	N.
+Recession	ភាពធ្លាក់ចុះសេដ្ឋកិច្ច	/rɪˈseʃ.ən/	N.
+Recovery	ការស្តារឡើងវិញ	/rɪˈkʌv.ɚ.i/	N.
+Reform	ការកែទម្រង់	/rɪˈfɔːrm/	N.
+Reformist	អ្នកធ្វើកំណែទម្រង់	/rɪˈfɔːr.mɪst/	Adj.
+Regulation	បទបញ្ជា	/ˌreɡ.jəˈleɪ.ʃən/	N.
+Relationship	ទំនាក់ទំនង	/rɪˈleɪ.ʃən.ʃɪp/	N.
+Religion	សាសនា	/rɪˈlɪdʒ.ən/	N.
+Report	របាយការណ៍	/rɪˈpɔːrt/	N.
+Representative	តំណាង	/ˌrep.rɪˈzen.tə.t̬ɪv/	N.
+Research	ការស្រាវជ្រាវ	/rɪˈsɝːtʃ/	N.
+Resignation	ការលាលែង	/ˌrez.ɪɡˈneɪ.ʃən/	N.
+Resilience	អត់ធ្មត់ខ្ពស់	/rɪˈzɪl.jəns/	N.
+Resource	ធនធាន	/ˈriː.sɔːrs/	N.
+Respect	ការគោរព	/rɪˈspekt/	N.
+Responsibility	ការទទួលខុសត្រូវ	/rɪˌspɑːn.səˈbɪl.ə.t̬i/	N.
+Revenue	ចំណូល	/ˈrev.ə.nuː/	N.
+Rhetoric	សុន្ទរកថាប្រកបដោយអារម្មណ៍	/ˈret̬.ɚ.ɪk/	N.
+Right	សិទ្ធិ (optional general context)	/raɪt/	N.
+Rights	សិទ្ធិ	/raɪts/	N.
+Risk	ហានិភ័យ	/rɪsk/	N.
+Role	តួនាទី	/roʊl/	N.
+Rule	ច្បាប់	/ruːl/	N.
 
   【 S 】
-Safety	សុវត្ថិភាព	/ˈseɪf.ti/
-Salary	ប្រាក់ខែ	/ˈsæl.ɚ.i/
-Sanction	ទណ្ឌកម្ម	/ˈsæŋk.ʃən/
-Scandal	រឿងអាស្រូវ	/ˈskæn.dəl/
-School	សាលា	/skuːl/
-Science	វិទ្យាសាស្ត្រ	/ˈsaɪ.əns/
-Security	សន្តិសុខ	/sɪˈkjʊr.ə.t̬i/
-Service	សេវាកម្ម	/ˈsɝː.vɪs/
-Settlement	កិច្ចព្រមព្រៀងបញ្ចប់	/ˈset̬.əl.mənt/
-Settlements	កិច្ចព្រមព្រៀងបញ្ចប់	/ˈset̬.əl.mənts/
-Skeptical	សង្ស័យ	/ˈskep.tɪ.kəl/
-Society	សង្គម	/səˈsaɪ.ə.t̬i/
-Solution	ដំណោះស្រាយ	/səˈluː.ʃən/
-Source	ប្រភព	/sɔːrs/
-Speech	សុន្ទរកថា	/spiːtʃ/
-Sport	កីឡា	/spɔːrt/
-Standard	ស្តង់ដារ	/ˈstæn.dɚd/
-Statesmanship	ភាពជាមេដឹកនាំប្រកបដោយគុណធម៌	/ˈsteɪts.mən.ʃɪp/
-Stimulus	ការជំរុញសេដ្ឋកិច្ច	/ˈstɪm.jə.ləs/
-Sister	បងស្រី/ប្អូនស្រី	/ˈsɪs.tɚ/
-Strategy	យុទ្ធសាស្ត្រ	/ˈstræt̬.ə.dʒi/
-Stress	សម្ពាធ	/stres/
-Structure	រចនាសម្ព័ន្ធ	/ˈstrʌk.tʃɚ/
-Student	សិស្ស	/ˈstuː.dənt/
-Success	ជោគជ័យ	/səkˈses/
-Support	ការគាំទ្រ	/səˈpɔːrt/
-System	ប្រព័ន្ធ	/ˈsɪs.təm/
+Safety	សុវត្ថិភាព	/ˈseɪf.ti/	N.
+Salary	ប្រាក់ខែ	/ˈsæl.ɚ.i/	N.
+Sanction	ទណ្ឌកម្ម	/ˈsæŋk.ʃən/	N.
+Scandal	រឿងអាស្រូវ	/ˈskæn.dəl/	N.
+School	សាលា	/skuːl/	N.
+Science	វិទ្យាសាស្ត្រ	/ˈsaɪ.əns/	N.
+Security	សន្តិសុខ	/sɪˈkjʊr.ə.t̬i/	N.
+Service	សេវាកម្ម	/ˈsɝː.vɪs/	N.
+Settlement	កិច្ចព្រមព្រៀងបញ្ចប់	/ˈset̬.əl.mənt/	N.
+Settlements	កិច្ចព្រមព្រៀងបញ្ចប់	/ˈset̬.əl.mənts/	N.
+Skeptical	សង្ស័យ	/ˈskep.tɪ.kəl/	Adj.
+Society	សង្គម	/səˈsaɪ.ə.t̬i/	N.
+Solution	ដំណោះស្រាយ	/səˈluː.ʃən/	N.
+Source	ប្រភព	/sɔːrs/	N.
+Speech	សុន្ទរកថា	/spiːtʃ/	N.
+Sport	កីឡា	/spɔːrt/	N.
+Standard	ស្តង់ដារ	/ˈstæn.dɚd/	N.
+Statesmanship	ភាពជាមេដឹកនាំប្រកបដោយគុណធម៌	/ˈsteɪts.mən.ʃɪp/	N.
+Stimulus	ការជំរុញសេដ្ឋកិច្ច	/ˈstɪm.jə.ləs/	N.
+Sister	បងស្រី/ប្អូនស្រី	/ˈsɪs.tɚ/	N.
+Strategy	យុទ្ធសាស្ត្រ	/ˈstræt̬.ə.dʒi/	N.
+Stress	សម្ពាធ	/stres/	N.
+Structure	រចនាសម្ព័ន្ធ	/ˈstrʌk.tʃɚ/	N.
+Student	សិស្ស	/ˈstuː.dənt/	N.
+Success	ជោគជ័យ	/səkˈses/	N.
+Support	ការគាំទ្រ	/səˈpɔːrt/	N.
+System	ប្រព័ន្ធ	/ˈsɪs.təm/	N.
 
   【 T 】
-Tax	ពន្ធ	/tæks/
-Teacher	គ្រូបង្រៀន	/ˈtiː.tʃɚ/
-Team	ក្រុម	/tiːm/
-Technology	បច្ចេកវិទ្យា	/tekˈnɑː.lə.dʒi/
-Term	អាណត្តិ/រយៈពេល	/tɝːm/
-Theory	ទ្រឹស្តី	/ˈθɪr.i/
-Threat	ការគំរាមកំហែង	/θret/
-Time	ពេលវេលា	/taɪm/
-Trade	ពាណិជ្ជកម្ម	/treɪd/
-Tradition	ប្រពៃណី	/trəˈdɪʃ.ən/
-Training	ការបណ្តុះបណ្តាល	/ˈtreɪ.nɪŋ/
-Transition	ការផ្លាស់ប្តូរដំណាក់កាល	/trænˈzɪʃ.ən/
-Transparency	ភាពថ្លាផ្អែម	/trænsˈper.ən.si/
-Transportation	ការដឹកជញ្ជូន	/ˌtræn.spɚˈteɪ.ʃən/
-Treatment	ការព្យាបាល	/ˈtriːt.mənt/
-Treaty	សន្ធិសញ្ញា	/ˈtriː.t̬i/
-Trust	ការជឿទុកចិត្ត	/trʌst/
-Truth	ការពិត	/truːθ/
+Take into account	គិត/ពិចារណា	/teɪk ˈɪntu əˈkaʊnt/	Phr.
+Tax	ពន្ធ	/tæks/	N.
+Teacher	គ្រូបង្រៀន	/ˈtiː.tʃɚ/	N.
+Team	ក្រុម	/tiːm/	N.
+Technology	បច្ចេកវិទ្យា	/tekˈnɑː.lə.dʒi/	N.
+Term	អាណត្តិ/រយៈពេល	/tɝːm/	N.
+Theory	ទ្រឹស្តី	/ˈθɪr.i/	N.
+Threat	ការគំរាមកំហែង	/θret/	N.
+Time	ពេលវេលា	/taɪm/	N.
+Trade	ពាណិជ្ជកម្ម	/treɪd/	N.
+Tradition	ប្រពៃណី	/trəˈdɪʃ.ən/	N.
+Training	ការបណ្តុះបណ្តាល	/ˈtreɪ.nɪŋ/	N.
+Transition	ការផ្លាស់ប្តូរដំណាក់កាល	/trænˈzɪʃ.ən/	N.
+Transparency	ភាពថ្លាផ្អែម	/trænsˈper.ən.si/	N.
+Transportation	ការដឹកជញ្ជូន	/ˌtræn.spɚˈteɪ.ʃən/	N.
+Treatment	ការព្យាបាល	/ˈtriːt.mənt/	N.
+Treaty	សន្ធិសញ្ញា	/ˈtriː.t̬i/	N.
+Trust	ការជឿទុកចិត្ត	/trʌst/	N.
+Truth	ការពិត	/truːθ/	N.
 
   【 U 】
-Understanding	ការយល់ដឹង	/ˌʌn.dɚˈstæn.dɪŋ/
-Unemployment	អត់ការងារ	/ˌʌn.ɪmˈplɔɪ.mənt/
-Union	សហភាព	/ˈjuː.njən/
-Unity	ភាពរួបរួម	/ˈjuː.nə.t̬i/
-University	សាកលវិទ្យាល័យ	/ˌjuː.nəˈvɝː.sə.t̬i/
-Update	ការធ្វើបច្ចុប្បន្នភាព	/ˌʌpˈdeɪt/
-Use	ការប្រើប្រាស់	/juːz/
+Understanding	ការយល់ដឹង	/ˌʌn.dɚˈstæn.dɪŋ/	N.
+Unemployment	អត់ការងារ	/ˌʌn.ɪmˈplɔɪ.mənt/	N.
+Union	សហភាព	/ˈjuː.njən/	N.
+Unity	ភាពរួបរួម	/ˈjuː.nə.t̬i/	N.
+University	សាកលវិទ្យាល័យ	/ˌjuː.nəˈvɝː.sə.t̬i/	N.
+Update	ការធ្វើបច្ចុប្បន្នភាព	/ˌʌpˈdeɪt/	N.
+Use	ការប្រើប្រាស់	/juːz/	N.
 
   【 V 】
-Vaccine	វ៉ាក់សាំង	/vækˈsiːn/
-Value	តម្លៃ	/ˈvæl.juː/
-Variety	ភាពចម្រុះ	/vəˈraɪ.ə.t̬i/
-Vehicle	យានយន្ត	/ˈviː.ɪ.kəl/
-Version	កំណែ	/ˈvɝː.ʒən/
-Victory	ជ័យជម្នះ	/ˈvɪk.tɚ.i/
-Veto	សិទ្ធិយកចិត្តទុកដាក់	/ˈviː.t̬oʊ/
-Violence	អំពើហិង្សា	/ˈvaɪ.ə.ləns/
-Virus	វីរុស	/ˈvaɪ.rəs/
-Vision	ទស្សនវិស័យ	/ˈvɪʒ.ən/
-Visionary	អ្នកមានទស្សនៈឆ្ងាយ	/ˈvɪʒ.ə.ner.i/
-Volunteer	អ្នកស្ម័គ្រចិត្ត	/ˌvɑː.lənˈtɪr/
-Vote	ការបោះឆ្នោត	/voʊt/
+Vaccine	វ៉ាក់សាំង	/vækˈsiːn/	N.
+Value	តម្លៃ	/ˈvæl.juː/	N.
+Variety	ភាពចម្រុះ	/vəˈraɪ.ə.t̬i/	N.
+Vehicle	យានយន្ត	/ˈviː.ɪ.kəl/	N.
+Version	កំណែ	/ˈvɝː.ʒən/	N.
+Victory	ជ័យជម្នះ	/ˈvɪk.tɚ.i/	N.
+Veto	សិទ្ធិយកចិត្តទុកដាក់	/ˈviː.t̬oʊ/	N.
+Violence	អំពើហិង្សា	/ˈvaɪ.ə.ləns/	N.
+Virus	វីរុស	/ˈvaɪ.rəs/	N.
+Vision	ទស្សនវិស័យ	/ˈvɪʒ.ən/	N.
+Visionary	អ្នកមានទស្សនៈឆ្ងាយ	/ˈvɪʒ.ə.ner.i/	Adj.
+Volunteer	អ្នកស្ម័គ្រចិត្ត	/ˌvɑː.lənˈtɪr/	N.
+Vote	ការបោះឆ្នោត	/voʊt/	N.
 
   【 W 】
-Wage	ប្រាក់ឈ្នួល	/weɪdʒ/
-War	សង្គ្រាម	/wɔːr/
-Water	ទឹក	/ˈwɔː.t̬ɚ/
-Wealth	ទ្រព្យសម្បត្តិ	/welθ/
-Weather	អាកាសធាតុ	/ˈweð.ɚ/
-Website	គេហទំព័រ	/ˈweb.saɪt/
-White House	វិមានប្រធានាធិបតីអាមេរិក	/ˈwaɪt ˌhaʊs/
-Welfare	សុខុមាលភាព	/ˈwel.fer/
-Wisdom	បញ្ញា	/ˈwɪz.dəm/
-Work	ការងារ	/wɝːk/
-Workforce	កម្លាំងការងារ	/ˈwɝːk.fɔːrs/
-World	ពិភពលោក	/wɝːld/
-Writing	ការសរសេរ	/ˈraɪ.t̬ɪŋ/
+Wage	ប្រាក់ឈ្នួល	/weɪdʒ/	N.
+War	សង្គ្រាម	/wɔːr/	N.
+Water	ទឹក	/ˈwɔː.t̬ɚ/	N.
+Wealth	ទ្រព្យសម្បត្តិ	/welθ/	N.
+Weather	អាកាសធាតុ	/ˈweð.ɚ/	N.
+Website	គេហទំព័រ	/ˈweb.saɪt/	N.
+White House	វិមានប្រធានាធិបតីអាមេរិក	/ˈwaɪt ˌhaʊs/	N.
+Welfare	សុខុមាលភាព	/ˈwel.fer/	N.
+Wisdom	បញ្ញា	/ˈwɪz.dəm/	N.
+Work	ការងារ	/wɝːk/	N.
+Workforce	កម្លាំងការងារ	/ˈwɝːk.fɔːrs/	N.
+World	ពិភពលោក	/wɝːld/	N.
+Writing	ការសរសេរ	/ˈraɪ.t̬ɪŋ/	N.
 
   【 X 】
-X-ray	កាំរស្មីអ៊ិច	/ˈeks.reɪ/
+X-ray	កាំរស្មីអ៊ិច	/ˈeks.reɪ/	N.
 
   【 Y 】
-Year	ឆ្នាំ	/jɪr/
-Youth	យុវជន	/juːθ/
+Year	ឆ្នាំ	/jɪr/	N.
+Youth	យុវជន	/juːθ/	N.
 
   【 Z 】
-Zone	តំបន់	/zoʊn/
+Zone	តំបន់	/zoʊn/	N.

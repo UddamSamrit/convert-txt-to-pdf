@@ -15,16 +15,22 @@
    python -m venv .venv
    .venv/bin/pip install -r requirements.txt
    ```
+   **MP3 requires ffmpeg:** `brew install ffmpeg` (Mac) or `sudo apt install ffmpeg` (Linux)
 
-3. **Generate PDF (default: Promissed-Land.txt):**
+3. **Generate PDF + MP3 (default: Promissed-Land.txt):**
    ```bash
-   .venv/bin/python text_to_pdf.py
+   .venv/bin/python main.py
+   .venv/bin/python main.py Promissed-Land.txt
    ```
-   Output: `result/Promissed-Land.pdf`
+   Output: `result/pdf/Promissed-Land.pdf` and `result/audio/Promissed-Land.mp3`
 
-4. **Generate PDF from another file in `data/`:**
+4. **PDF only (skip MP3):**
    ```bash
-   .venv/bin/python text_to_pdf.py OtherFile.txt
+   .venv/bin/python main.py --no-mp3
    ```
-   Output: `result/OtherFile.pdf`
+
+5. **MP3 only (skip PDF):**
+   ```bash
+   .venv/bin/python main.py --no-pdf
+   ```
 
