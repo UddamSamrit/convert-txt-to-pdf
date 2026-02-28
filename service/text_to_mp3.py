@@ -1,15 +1,14 @@
-"""Generate single MP3 audio with all vocabulary words using gTTS + ffmpeg."""
+"""Generate single MP3: vocabulary (English + Khmer) and Q&A, batched with gTTS + ffmpeg."""
 import os
 import shutil
 import subprocess
 import tempfile
-from concurrent.futures import ThreadPoolExecutor, as_completed
+import time
 
 SCRIPT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RESULT_DIR = os.path.join(SCRIPT_DIR, "result")
 AUDIO_DIR = os.path.join(RESULT_DIR, "audio")
-BATCH_SIZE = 30  # words per gTTS call
-MAX_WORKERS = 5  # parallel batches
+MAX_TTS_CHARS = 4500  # gTTS limit; split long text
 
 
 def _check_ffmpeg():
@@ -17,21 +16,26 @@ def _check_ffmpeg():
     return shutil.which("ffmpeg") is not None
 
 
-def _generate_batch(args):
-    """Generate MP3 for a batch of words. Returns (index, filepath) or (index, None)."""
-    idx, batch_text, out_path = args
-    try:
-        from gtts import gTTS
+def _truncate_or_split(text, max_len=MAX_TTS_CHARS):
+    """Split long text into chunks for gTTS."""
+    text = (text or "").strip()
+    if len(text) <= max_len:
+        return [text] if text else []
+    chunks = []
+    while text:
+        chunk = text[:max_len]
+        last_period = chunk.rfind(". ")
+        if last_period > max_len // 2:
+            chunk = chunk[: last_period + 1]
+            text = text[last_period + 1 :].lstrip()
+        else:
+            text = text[max_len:].lstrip()
+        chunks.append(chunk)
+    return chunks
 
-        tts = gTTS(text=batch_text, lang="en", slow=False)
-        tts.save(out_path)
-        return (idx, out_path)
-    except Exception as e:
-        return (idx, None)
 
-
-def generate(words, output_name):
-    """Generate one MP3 file with all words spoken in sequence."""
+def generate(entries, output_name, quiz=None):
+    """Generate one MP3: vocabulary (English then Khmer per word) + Q&A (English)."""
     try:
         from gtts import gTTS
     except ImportError:
@@ -46,48 +50,92 @@ def generate(words, output_name):
 
     os.makedirs(AUDIO_DIR, exist_ok=True)
     out_path = os.path.join(AUDIO_DIR, output_name)
-    total = len(words)
+    quiz = quiz or []
+    total_vocab = len(entries)
 
-    if os.path.exists(out_path):
-        print(f"MP3 exists, skip: {out_path}")
-        return
+    # Vocabulary: English then Khmer per word (alternating for proper English->Khmer pairing)
+    vocab_segments = []  # list of (text, lang) tuples
+    for en_word, km_word in entries:
+        en_word = (en_word or "").strip()
+        km_word = (km_word or "").strip()
+        if en_word:
+            vocab_segments.append((en_word, "en"))
+        if km_word:
+            vocab_segments.append((km_word, "km"))
 
-    # Batch words: "word1. word2. word3." for natural pauses
-    batches = []
-    for i in range(0, total, BATCH_SIZE):
-        chunk = words[i : i + BATCH_SIZE]
-        batches.append(". ".join(chunk) + ("." if chunk else ""))
-
-    num_batches = len(batches)
-    print(f"Generating 1 MP3 with {total} words ({num_batches} batches, {MAX_WORKERS} parallel)...")
+    num_vocab = len(entries)
+    num_quiz = len(quiz)
+    print(f"Generating 1 MP3: English + Khmer vocabulary ({total_vocab} words), {num_quiz} Q&A...")
     print("(Requires internet.)\n")
 
     with tempfile.TemporaryDirectory() as tmpdir:
-        tasks = [
-            (i, text, os.path.join(tmpdir, f"{i:04d}.mp3"))
-            for i, text in enumerate(batches)
-        ]
+        segment_files = []
 
-        results = {}
-        done = 0
-        with ThreadPoolExecutor(max_workers=MAX_WORKERS) as executor:
-            futures = {executor.submit(_generate_batch, t): t[0] for t in tasks}
-            for future in as_completed(futures):
-                idx, fp = future.result()
-                results[idx] = fp
-                done += 1
-                pct = int(done / num_batches * 100)
-                print(f"[{done}/{num_batches}] {pct}%")
+        # 1. Vocabulary: English then Khmer per word (alternating)
+        # Delay between gTTS calls to avoid 429 Too Many Requests
+        TTS_DELAY = 0.5
+        RETRY_DELAY = 5
 
-        files = [results[i] for i in range(num_batches) if results[i] is not None]
+        def _save_tts(text, lang, path, max_retries=3):
+            for attempt in range(max_retries):
+                try:
+                    tts = gTTS(text=text, lang=lang, slow=False)
+                    tts.save(path)
+                    return
+                except Exception as e:
+                    if "429" in str(e) and attempt < max_retries - 1:
+                        time.sleep(RETRY_DELAY * (attempt + 1))
+                    else:
+                        raise
 
-        if not files:
+        for i, (text, lang) in enumerate(vocab_segments):
+            fp = os.path.join(tmpdir, f"v{i:06d}_{lang}.mp3")
+            try:
+                _save_tts(text, lang, fp)
+                segment_files.append(fp)
+                time.sleep(TTS_DELAY)
+            except Exception as e:
+                print(f"  Vocab {i + 1} {lang.upper()} - skip: {e}")
+                time.sleep(TTS_DELAY * 2)
+            if (i + 1) % 100 == 0 or i == len(vocab_segments) - 1:
+                pct = int((i + 1) / len(vocab_segments) * 50)
+                print(f"  Vocabulary [{i + 1}/{len(vocab_segments)}] {pct}%")
+
+        # 2. Q&A: Question then Answer (English, then Khmer if present)
+        for i, item in enumerate(quiz):
+            q, a = item[0], item[1]
+            q_km = item[2] if len(item) > 2 else None
+            a_km = item[3] if len(item) > 3 else None
+            segments = [
+                (f"Question {i + 1}. {q}", "en", "q"),
+                (q_km, "km", "qkm") if q_km else None,
+                (f"Answer {i + 1}. {a}", "en", "a"),
+                (a_km, "km", "akm") if a_km else None,
+            ]
+            for seg in segments:
+                if seg is None:
+                    continue
+                text, lang, label = seg
+                chunks = _truncate_or_split(text)
+                for k, chunk in enumerate(chunks):
+                    fp = os.path.join(tmpdir, f"q{i:04d}_{label}{k}.mp3")
+                    try:
+                        _save_tts(chunk, lang, fp)
+                        segment_files.append(fp)
+                        time.sleep(TTS_DELAY)
+                    except Exception as e:
+                        print(f"  Q{i + 1} {label} - skip: {e}")
+            if (i + 1) % 10 == 0 or i == num_quiz - 1:
+                pct = 50 + int((i + 1) / num_quiz * 50)
+                print(f"  Q&A [{i + 1}/{num_quiz}] {pct}%")
+
+        if not segment_files:
             print("No audio generated.")
             return
 
         list_path = os.path.join(tmpdir, "list.txt")
         with open(list_path, "w") as f:
-            for fp in files:
+            for fp in segment_files:
                 f.write(f"file '{fp}'\n")
 
         subprocess.run(
