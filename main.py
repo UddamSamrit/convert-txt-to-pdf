@@ -21,15 +21,80 @@ DATA_DIR = os.path.join(SCRIPT_DIR, "data")
 
 
 def _parse_vocabulary(lines):
-    """Parse vocabulary file into rows (for PDF), words (for MP3), and quiz (Q&A from book)."""
+    """Parse vocabulary file into rows (for PDF), words (for MP3), quiz (Q&A), and searchable terms."""
     rows = []
     words = []
     quiz = []
+    book_name = None  # from quiz header: "after finishing X"
+    searchable_terms = []  # (term, meaning) from SEARCHABLE TERMS section
+    wealth_files = []  # (num, rich, poor) from WEALTH FILES section
+    wealth_principles = []  # (num, text) from WEALTH PRINCIPLES section
+    in_searchable_section = False
+    in_wealth_files = False
+    in_wealth_principles = False
     for line in lines:
-        line = line.strip()
+        raw = line.strip()
+        if "WEALTH PRINCIPLES" in raw.upper():
+            in_searchable_section = False
+            in_wealth_files = False
+            in_wealth_principles = True
+            continue
+        if "WEALTH FILES" in raw.upper():
+            in_searchable_section = False
+            in_wealth_files = True
+            in_wealth_principles = False
+            continue
+        if "SEARCHABLE TERMS" in raw.upper():
+            in_searchable_section = True
+            in_wealth_files = False
+            in_wealth_principles = False
+            continue
+        if in_wealth_principles:
+            if raw.startswith("═"):
+                in_wealth_principles = False
+                continue
+            if raw:
+                parts = raw.split("\t", 2)
+                if len(parts) >= 2 and parts[0].strip() and parts[1].strip():
+                    if parts[0].strip() != "#" and parts[1].strip().lower() != "principle":
+                        text_km = unicodedata.normalize("NFC", parts[2].strip()) if len(parts) >= 3 and parts[2].strip() else None
+                        wealth_principles.append((parts[0].strip(), parts[1].strip(), text_km))
+            continue
+        if in_wealth_files:
+            if raw.startswith("═"):
+                in_wealth_files = False
+                continue
+            if raw:
+                parts = raw.split("\t", 4)
+                if len(parts) >= 3 and parts[0].strip() and parts[1].strip() and parts[2].strip():
+                    if parts[0].strip() != "#" and parts[1].strip().lower() != "rich":
+                        rich_km = unicodedata.normalize("NFC", parts[3].strip()) if len(parts) >= 4 and parts[3].strip() else None
+                        poor_km = unicodedata.normalize("NFC", parts[4].strip()) if len(parts) >= 5 and parts[4].strip() else None
+                        wealth_files.append((parts[0].strip(), parts[1].strip(), parts[2].strip(), rich_km, poor_km))
+            continue
+        if in_searchable_section:
+            if raw.startswith("═"):
+                in_searchable_section = False
+                continue
+            if raw:
+                parts = raw.split("\t", 3)
+                if len(parts) >= 4 and parts[0].strip() and parts[1].strip() and parts[2].strip() and parts[3].strip():
+                    if parts[0].strip().lower() != "term" or parts[1].strip().lower() != "khmer":
+                        term = parts[0].strip()
+                        khmer = unicodedata.normalize("NFC", parts[1].strip())
+                        ipa = unicodedata.normalize("NFC", parts[2].strip())
+                        wtype = parts[3].strip()
+                        searchable_terms.append((term, khmer, ipa, wtype))
+            continue
+        line = raw
         if not line or line.startswith("─") or line.startswith("Word\t"):
             continue
-        if line.startswith("═") or "READING COMPREHENSION QUIZ" in line:
+        if line.startswith("═"):
+            continue
+        m = re.search(r"after finishing ([^.)]+)\.?", line, re.I)
+        if m:
+            book_name = m.group(1).strip()
+        if "READING COMPREHENSION QUIZ" in line:
             continue
         if "【" in line and "】" in line:
             section_letter = line.replace("【", "").replace("】", "").strip()
@@ -55,7 +120,7 @@ def _parse_vocabulary(lines):
                 rows.append(("data", word, khmer, ipa, wtype))
                 if word:
                     words.append(word)
-    return rows, words, quiz
+    return rows, words, quiz, book_name, searchable_terms, wealth_files, wealth_principles
 
 
 def main():
@@ -80,13 +145,13 @@ def main():
         content = f.read()
 
     lines = content.split("\n")
-    rows, words, quiz = _parse_vocabulary(lines)
+    rows, words, quiz, book_name, searchable_terms, wealth_files, wealth_principles = _parse_vocabulary(lines)
     title_line1 = lines[0].strip() if len(lines) > 0 else "A–Z VOCABULARY"
     title_line2 = lines[1].strip() if len(lines) > 1 else "English – Khmer – IPA – Part of speech"
 
     if args.pdf:
         from service.text_to_pdf import generate as generate_pdf
-        generate_pdf(rows, title_line1, title_line2, output_name, quiz=quiz)
+        generate_pdf(rows, title_line1, title_line2, output_name, quiz=quiz, book_name=book_name, searchable_terms=searchable_terms, wealth_files=wealth_files, wealth_principles=wealth_principles)
 
     if args.mp3:
         from service.text_to_mp3 import generate as generate_mp3
